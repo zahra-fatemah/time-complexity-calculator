@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Time Complexity Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Time Complexity Calculator</h1>
+
+<select id="language">
+    <option value="c">C</option>
+    <option value="cpp">C++</option>
+    <option value="java">Java</option>
+    <option value="python">Python</option>
+</select>
+
+<textarea id="codeInput" placeholder="Paste your code here..."></textarea>
+
+<button onclick="analyzeCode()">Analyze</button>
+
+<h2>Highlighted Code</h2>
+<pre id="highlightedCode"></pre>
+
+<div id="result"></div>
+
+</body>
+<script src="script.js"></script>
+</html>
